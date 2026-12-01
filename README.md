@@ -3,7 +3,7 @@
 The sum of 1/p over all primes p diverges.
 
 **Source:** Wikipedia, "Divergence of the sum of the reciprocals of the primes"; Freek Wiedijk, *Formalizing 100 Theorems*, item 81.
-**Status:** verified, Tier 1. This one is calibration: Mathlib already has the result, and we re-proved it to test the pipeline.
+**Status:** verified, Tier 1. This one is calibration: Mathlib already has the result (`not_summable_one_div_on_primes`); we stated it independently twice and derived it from that lemma to test the pipeline.
 
 ## What is checked
 
@@ -12,7 +12,7 @@ The sum of 1/p over all primes p diverges.
 
 ## Proof
 
-Proof reduces to Mathlib's not_summable_one_div_on_primes (the same theorem in Summable form); the work is converting Summable to the partial-sum divergence statement. It does not reprove divergence from more basic lemmas, so as a calibration it is weaker than intended.
+Proof reduces to Mathlib's `not_summable_one_div_on_primes` (the same theorem in `Summable` form); the work is converting Summable to the partial-sum divergence statement. It does not reprove divergence from more basic lemmas, so as a calibration it is weaker than intended.
 
 ## Check it yourself
 
